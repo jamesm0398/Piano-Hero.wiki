@@ -5,9 +5,12 @@ This wiki contains information about what Piano Hero does, and instructions for 
 
 ## Quick Navigation
 
+***
+
+[About Piano Hero](https://github.com/jamesm0398/Piano-Hero/wiki/About-Piano-Hero) | [Setup Guide](https://github.com/jamesm0398/Piano-Hero/wiki/Setup-Guide)
 
 ## Questions about Piano Hero?
-Check out or **Contact** page for information about getting in touch with us
+Check out our [**Contact**](https://github.com/jamesm0398/Piano-Hero/wiki/Contact) page for information about getting in touch with us
 
 
 ***
