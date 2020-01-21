@@ -10,6 +10,6 @@ Piano Hero is a system that allows user to learn the piano by using their own ke
 * Load pre-existing MIDI files from the PC onto the external microcontroller
 * Select a speed at which to play the song from the desktop app
 
-## Additional Information
+## Additional information
 * **Setup Guide** - learn how to get Piano Hero setup and running
 * **Technical Overview** - a section geared towards giving the specific technical information about Piano Hero
