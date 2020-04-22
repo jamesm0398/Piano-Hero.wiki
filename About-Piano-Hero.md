@@ -3,7 +3,7 @@ Piano Hero is a system that allows user to learn the piano by using their own ke
 * LED Strip - will be placed on top of the user's piano keyboard
 * Microcontroller - connected to the LED strip by wire, and to the user's PC by WiFi, its main function is to use a loaded MIDI file to light up the corresponding LEDs on the strip
 * Desktop App - desktop application acting as the user interface between the keyboard and the online file conversion service.
-* Online Wav to MIDI File Converter - a cloud service using Tensorflow to convert a wav file that the user uploads into a MIDI file
+* Wav to MIDI File Converter - a  service using Tensorflow to convert a wav file that the user uploads into a MIDI file
 
 ##  Features include:
 * Ability to select a wav file and convert it to a MIDI file using our own built online service
